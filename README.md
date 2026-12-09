@@ -26,6 +26,7 @@ GeoScene Pro Skills 是面向 GeoScene Pro 智能助理V2.0及以上版本构建
 ```text
 geoscene-pro-skills/
 ├── README.md
+├── NOTICE.md
 ├── dinsar-workflow/             
 ├── mapping-diandizitu/           
 ├── las-building-footprint/       
