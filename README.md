@@ -1,6 +1,6 @@
 ## 项目简介
 
-GeoScene Pro Skills 是面向 GeoScene Pro 智能助理V2.0及以上版本构建的专业技能集合，旨在将 GIS 专业知识、业务处理流程与 GeoScene Pro 工具能力相结合，使智能助理能够理解用户的地理空间任务需求，并调用相应工具完成专业 GIS 操作。GeoScene Pro智能助理 V2.0下载地址：https://www.geosceneonline.cn/solutions/#/solutionDetail/72bc9f139ad040a6b7b614c0f166260e
+GeoScene Pro Skills 是面向 GeoScene Pro 智能助理V2.0及以上版本构建的专业技能集合，旨在将 GIS 专业知识、业务处理流程与 GeoScene Pro 工具能力相结合，使智能助理能够理解用户的地理空间任务需求，并调用相应工具完成专业 GIS 操作。GeoScene Pro 智能助理 V2.0 下载地址：[点击下载](https://www.geosceneonline.cn/solutions/#/solutionDetail/72bc9f139ad040a6b7b614c0f166260e)
 
 本仓库持续收集、整理和扩展适用于 GeoScene Pro 的各类 Skills，覆盖地图制图、遥感影像处理、空间分析等 GIS 专业领域，为 GeoScene Pro 智能助理提供可复用、可扩展的专业技能。
 
