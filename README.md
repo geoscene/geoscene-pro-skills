@@ -1,7 +1,3 @@
-# GeoScene Pro Skills
-
-**GeoScene Pro 智能助理技能库**
-
 ## 项目简介
 
 GeoScene Pro Skills 是面向 GeoScene Pro 智能助理构建的专业技能集合，旨在将 GIS 专业知识、业务处理流程与 GeoScene Pro 工具能力相结合，使智能助理能够理解用户的地理空间任务需求，并调用相应工具完成专业 GIS 操作。
