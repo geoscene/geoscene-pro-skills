@@ -1,0 +1,125 @@
+THIRD-PARTY LICENSES — assets/vendor/shp.min.js
+================================================
+
+本文件是 assets/vendor/shp.min.js 随包再分发时必须附带的第三方许可声明。
+shp.min.js 是 shapefile-js（shpjs）6.2.0 的浏览器端打包产物（单一 UMD bundle），
+内含下列 4 个组件；各组件著作权归各自权利人所有，不在本技能的版权声明范围内。
+
+核对依据（可复现）：
+  · 与上游 shpjs@6.2.0 的 dist/shp.js 逐项比对特征字符串，全部命中一致
+    （but-unzip~ 1 / __VERSION__ 1 / MGRSPoint 6 / fromMGRS 1 /
+      EPSG:3857 6 / proj4.Point will be removed 1）
+  · 上游 shpjs@6.2.0 的 package.json dependencies 恰为
+    but-unzip ^0.1.4、parsedbf ^2.0.0、proj4 ^2.1.4
+  · 未包含 JSZip / pako / iconv-lite / lie / setImmediate / wkt-parser
+    （标识符检索命中数为 0）
+
+组件清单
+  1) shapefile-js (shpjs) 6.2.0      MIT         原文见本文件 §1
+  2) proj4（含 mgrs 模块）           MIT         原文见本文件 §2
+  3) parsedbf 2.x                    MIT         原文见本文件 §3
+  4) but-unzip 0.1.4                 Apache-2.0  全文见同目录 but-unzip-LICENSE.txt
+
+注意：but-unzip 采用 Apache-2.0（非 MIT），其许可副本按 Apache-2.0 第 4(a) 条
+单独存放于本目录的 but-unzip-LICENSE.txt，两份文件须一并随包分发。
+but-unzip 上游包内无 NOTICE 文件，故不涉及 Apache-2.0 第 4(d) 条。
+
+--------------------------------------------------------------------------------
+1) shapefile-js (shpjs) 6.2.0 — MIT
+   https://github.com/calvinmetcalf/shapefile-js
+
+The MIT License (MIT)
+Copyright © 2024 - Calvin Metcalf and other `shapefile-js` contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+2) proj4js（含 mgrs 模块）— MIT
+   https://github.com/proj4js/proj4js
+
+Proj4js -- Javascript reprojection library.
+
+Authors:
+  Mike Adair               madair@dmsolutions.ca
+  Richard Greenwood        rich@greenwoodmap.com
+  Didier Richard           didier.richard@ign.fr
+  Stephen Irons            stephen.irons@clear.net.nz
+  Olivier Terral           oterral@gmail.com
+  Calvin Metcalf           cmetcalf@appgeo.com
+
+Copyright (c) 2014, Mike Adair, Richard Greenwood, Didier Richard,
+Stephen Irons, Olivier Terral and Calvin Metcalf
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+3) parsedbf 2.x — MIT
+   https://github.com/calvinmetcalf/parseDBF
+
+The MIT License (MIT)
+
+Copyright (c) 2013 Calvin Metcalf
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+4) but-unzip 0.1.4 — Apache-2.0
+   https://github.com/samthor/but-unzip
+   许可全文：同目录 but-unzip-LICENSE.txt
+
+--------------------------------------------------------------------------------
+说明：本 bundle 在生产构建时剥离了原始 license banner，本文件与
+but-unzip-LICENSE.txt 即为 MIT / Apache-2.0 条款要求的「版权声明与许可声明随附」。
+删除或修改这些文件会导致再分发不合规，请勿删除。
+
+上游版本以 shpjs@6.2.0 的依赖解析结果为准；proj4 与 parsedbf 的 MIT 文本在 2.x
+各版本间未发生变化，故未逐版锁定小版本号。上游许可如有更新，以其仓库当前
+LICENSE 文件为准。
+
+维护提示：升级 assets/vendor/shp.min.js 时须重新核对该文件内的组件清单，
+尤其注意是否新增了非 MIT 许可的依赖。
