@@ -13,11 +13,11 @@ GeoScene Pro Skills 是面向 GeoScene Pro 智能助理V2.0及以上版本构建
 
 | Skill | 能力 | 最低支持版本 |
 |---|---|---|
-| dinsar-workflow | D-InSAR地表沉降监测工作流 | GeoScene Pro 7.1及以上 |
-| uav-ortho-dom-production | 无人机正射影像生产 | GeoScene Pro 6.1及以上 |
-| lod2-slpk-builder | 基于点云生成LOD2模型 | GeoScene Pro 6.1及以上 |
-| las-building-footprint | 基于点云生成建筑物面 | GeoScene Pro 6.1及以上 |
-| mapping-dianziditu | 电子地图自动化制图 | GeoScene Pro 6.1及以上 |
+| dinsar-workflow | D-InSAR地表沉降监测工作流 | 必须GeoScene Pro 7.1及以上 |
+| uav-ortho-dom-production | 无人机正射影像生产 | 建议GeoScene Pro 6.1及以上 |
+| lod2-slpk-builder | 基于点云生成LOD2模型 | 必须GeoScene Pro 6.1及以上 |
+| las-building-footprint | 基于点云生成建筑物面 | 必须GeoScene Pro 6.1及以上 |
+| mapping-dianziditu | 电子地图自动化制图 | 建议GeoScene Pro 6.1及以上 |
 
 ## 仓库目录结构
 
