@@ -1,6 +1,4 @@
 ---
-agent_created: true
-disable: false
 name: "las-building-footprint"
 description: "从点云（LAS 文件）提取建筑物矢量面（Footprint），包含 LAS 数据集创建、建筑物分类、栅格化、空洞填充及规则化等完整流程。触发词：点云建筑物提取、LAS建筑面、点云分类建筑、从LiDAR生成建筑轮廓、building footprint from lidar。当用户需要将激光点云数据转换为建筑物多边形矢量时使用此技能。工具调用中，用户如无特殊说明，使用工具的默认设置。"
 security-level: 0
