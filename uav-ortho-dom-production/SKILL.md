@@ -1,6 +1,4 @@
 ﻿---
-version: v1.1.0
-agent_created: true
 name: "uav-ortho-dom-production"
 license: "Apache-2.0"
 description: "桌面端 GeoScene Pro 无人机影像产品生产 Skill：支持 DOM / DSM / DTM，区分快速与精确两种模式。当用户要求"无人机影像生产"、"生成正射影像/DOM"、"出 DSM/DTM"、"UAV 空三/平差"、"做接缝线与匀色"，或提供带 EXIF GPS的无人机照片要求产出影像产品时使用。只做 DOM 时仅插值 DTM、不生成 DSM。六阶段 14 步：建库装载→相机模型（报告按需）→立体模型/点云/DTM（DSM 按需）→应用 DTM 正射→候选/金字塔/匀色/接缝线→导出。含核对表、逐步参数、质量门限、踩坑与断点续跑。"
