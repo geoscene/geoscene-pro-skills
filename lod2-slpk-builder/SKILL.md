@@ -2,6 +2,7 @@
 agent_created: true
 name: "lod2-slpk-builder"
 description: "从建筑物面（Shapefile/GDB）和 DSM 数字表面模型生成 LOD2 三维白膜，并导出为 SLPK（Scene Layer Package）格式。触发词：生成三维白膜、LOD2建筑、SLPK、白膜生成、3D建筑模型。当用户需要从DSM和建筑物矢量数据创建三维白膜模型时使用此技能。"
+license: "Apache-2.0"
 security-level: 0
 ---
 
