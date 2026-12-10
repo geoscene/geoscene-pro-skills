@@ -1,9 +1,7 @@
 ---
-version: v1.1.0
-agent_created: true
 name: "geoscene-pro-dianziditu"
-license: "Apache-2.0"
 description: "GeoScene Pro 电子地图制图技能（仅适用于 GeoScene Pro 工程内的地图图层，对其符号、标注、渲染器、DisplayFilter 做配置或修改）。根据用户输入的地图数据（图层、要素类型、比例尺等），通过 Pro 智能助理内置工具完成电子地图标准符号化、标注配置、渲染器设置、DisplayFilter；支持参考图片风格匹配（深色主题/暗色风格/整体换主题）的批量改色工作流。 触发词：电子地图/电子地图制图/天地图样式电子地图/参考图片/图片效果/按图片/深色主题/暗色风格/做成和图中一样/提取图片颜色/整体换主题。"
+license: "Apache-2.0"
 security-level: 0
 ---
 

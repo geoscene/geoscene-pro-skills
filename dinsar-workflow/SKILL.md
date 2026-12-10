@@ -1,6 +1,6 @@
 ---
 name: "dinsar-workflow"
-description: "桌面端 GeoScene Pro 的 Sentinel-1 DInSAR（差分干涉雷达）矿区沉降/地表形变监测工作流 Skill。当用户要求\"执行 DInSAR 工作流\"、\"矿区沉降监测\"、\"地表形变监测\"、\"生成形变图/沉降图\"、\"做 InSAR/干涉测量\"、\"两期 SAR 影像做干涉\"，或提供一对 Sentinel-1 SLC 影像（参考/二次）要求产出位移栅格时使用。通过 GeoScene Pro 智能助理逐步骤执行 14 步工具链，含中间产物命名约定（时间戳防冲突）、断点续跑、轨道文件缓存检查、每步结果压缩（状态+输出路径+耗时）与进度噪音过滤。"
+description: "桌面端 GeoScene Pro 的 Sentinel-1 DInSAR（差分干涉雷达）矿区沉降/地表形变监测工作流 Skill。当用户要求\"执行 DInSAR 工作流\"、\"矿区沉降监测\"、\"地表形变监测\"、\"生成形变图/沉降图\"、\"做 InSAR/干涉测量\"、\"两期 SAR 影像做干涉\"，或提供一对 Sentinel-1 SLC 影像（参考/二次）要求产出位移栅格时使用。通过 GeoScene Pro 智能助理逐步骤执行 14 步工具链，含中间产物命名约定（时间戳防冲突）、断点续跑、轨道文件缓存检查、每步结果压缩（状态+输出路径+耗时）与进度噪音过滤。技能中部分工具要求GeoScene Pro 7.1及以上版本"
 license: "Apache-2.0"
 security-level: 0
 ---
